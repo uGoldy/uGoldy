@@ -35,7 +35,7 @@ My focus ia on creating fun and useful solutions with great UX/UI in mind.
 
 #### Need to get in connect with me?:
 
-[<img align="left" alt="Link to linkedIn - Sondre Gullik Eikenæs | LinkedIn" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/2048px-LinkedIn_icon.svg.png" />][linkedin] Sondre Gullik Eikenæs
+[<img align="left" alt="Link to linkedIn - Sondre Gullik Eikenæs | LinkedIn" width="22px" src="https://www.svgrepo.com/show/157006/linkedin.svg" />][linkedin] Sondre Gullik Eikenæs
 <br />
 
 <br />
