@@ -2,11 +2,11 @@
 
 ---
 
-I'm a Senior Engineer, Product Expertise for Sopra Steria.
-My focus ia on creating fun and useful solutions with great UX/UI in mind.
+I'm a Senior Engineer.
+My focus is on creating fun and useful solutions with great UX/UI in mind.
 
 - 🚀 I’m currently trying to learning new skills and enhancing old ones.
-- 🗓 2026 Goals: Publish a new app to App Store
+- 🗓 Goals: Publish a new app to App Store
 
 #### Languages and Tools:
 
